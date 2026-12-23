@@ -3,7 +3,6 @@ apiVersion: monitoring.coreos.com/v1
 kind: ServiceMonitor
 metadata:
   name: {{ .Release.Name }}-servicemonitor
-  namespace: {{ .Values.namespace }}
   labels:
     release: {{ .Values.prometheusOperator }}
     {{- include "junos_exporter.labels" . | nindent 4 }}

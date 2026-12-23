@@ -16,12 +16,12 @@ type filter struct {
 
 type filterCounter struct {
 	Name    string `xml:"counter-name"`
-	Packets int64  `xml:"packet-count"`
-	Bytes   int64  `xml:"byte-count"`
+	Packets uint64 `xml:"packet-count"`
+	Bytes   uint64 `xml:"byte-count"`
 }
 
 type filterPolicer struct {
 	Name    string `xml:"policer-name"`
-	Packets int64  `xml:"packet-count"`
-	Bytes   int64  `xml:"byte-count"`
+	Packets uint64 `xml:"packet-count"`
+	Bytes   uint64 `xml:"byte-count"`
 }

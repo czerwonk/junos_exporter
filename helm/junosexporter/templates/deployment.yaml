@@ -44,7 +44,7 @@ spec:
           imagePullPolicy: {{ .Values.image.pullPolicy }}
           command:
           - /app/junos_exporter
-          {{- if .Values.extraArgs }}
+          {{- if or .Values.configyml .Values.extraArgs }}
           args:
           {{- if .Values.configyml }}
           - -config.file=/config/config.yml
